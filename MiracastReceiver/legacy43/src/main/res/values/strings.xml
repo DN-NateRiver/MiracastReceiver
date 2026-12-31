@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">投屏接收器 4.3</string>
+
+    <string name="device_name_label">设备名称</string>
+    <string name="rename">修改名称</string>
+    <string name="ip_label">局域网地址</string>
+    <string name="ip_unknown">未获取到</string>
+    <string name="status_dlna">DLNA 投屏（视频 App 的"投屏"按钮）</string>
+    <string name="status_miracast">Miracast 镜像（Win+K / 手机无线显示）</string>
+    <string name="status_running">运行中</string>
+    <string name="status_stopped">未运行</string>
+    <string name="diagnostics_title">设备自检</string>
+    <string name="refresh_diagnostics">刷新自检</string>
+    <string name="autostart">开机自动启动</string>
+    <string name="allow_1080p60">允许 1080p60 镜像（老芯片可能卡顿）</string>
+    <string name="decoder_name">指定解码器（留空自动）</string>
+    <string name="export_logs">导出日志</string>
+    <string name="clear_logs">清空日志</string>
+    <string name="restart_service">重启接收服务</string>
+    <string name="back">返回</string>
+    <string name="hint_phone_dlna">手机和电视连同一个 Wi-Fi，在视频 App 里点"投屏"，选择 "</string>
+    <string name="hint_phone_dlna_tail">"</string>
+    <string name="notification_title">投屏接收器运行中</string>
+    <string name="notification_text">DLNA：%1$s　Miracast：%2$s</string>
+    <string name="player_no_signal">等待投屏画面…</string>
+    <string name="player_miracast">Miracast 镜像中　按返回键退出</string>
+    <string name="player_dlna">DLNA 播放中　按返回键停止</string>
+    <string name="saving">已保存</string>
+</resources>

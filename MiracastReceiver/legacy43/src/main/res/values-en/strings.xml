@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cast Receiver 4.3</string>
+
+    <string name="device_name_label">Device name</string>
+    <string name="rename">Rename</string>
+    <string name="ip_label">LAN address</string>
+    <string name="ip_unknown">Not available</string>
+    <string name="status_dlna">DLNA (the "Cast" button in video apps)</string>
+    <string name="status_miracast">Miracast (Win+K / phone wireless display)</string>
+    <string name="status_running">Running</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="diagnostics_title">Diagnostics</string>
+    <string name="refresh_diagnostics">Refresh diagnostics</string>
+    <string name="autostart">Start on boot</string>
+    <string name="allow_1080p60">Allow 1080p60 mirroring (may stutter on old SoCs)</string>
+    <string name="decoder_name">Decoder name (empty = automatic)</string>
+    <string name="export_logs">Export logs</string>
+    <string name="clear_logs">Clear logs</string>
+    <string name="restart_service">Restart receiver service</string>
+    <string name="back">Back</string>
+    <string name="hint_phone_dlna">Connect the phone to the same Wi-Fi, tap "Cast" in the video app and choose "</string>
+    <string name="hint_phone_dlna_tail">"</string>
+    <string name="notification_title">Cast receiver is running</string>
+    <string name="notification_text">DLNA: %1$s　Miracast: %2$s</string>
+    <string name="player_no_signal">Waiting for a cast…</string>
+    <string name="player_miracast">Miracast mirroring　Press BACK to exit</string>
+    <string name="player_dlna">DLNA playing　Press BACK to stop</string>
+    <string name="saving">Saved</string>
+</resources>

@@ -21,3 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "MiracastReceiver"
 include(":app")
+// Android 4.3 (API 18) 投屏接收端，见 docs/安卓4.3电视投屏工具-需求分析.md
+include(":legacy43")
